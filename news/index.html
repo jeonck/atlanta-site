@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>애틀랜타 소식 — 애틀랜타 정착·생활 가이드</title>
+<meta name="description" content="애틀랜타 지역 뉴스와 시청·학군 공지 모음. 매일 새벽 자동으로 갱신됩니다.">
+<link rel="canonical" href="https://atlanta.metacog.co.kr/news/">
+<meta property="og:site_name" content="애틀랜타 정착·생활 가이드">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:title" content="애틀랜타 소식 — 애틀랜타 정착·생활 가이드">
+<meta property="og:description" content="애틀랜타 지역 뉴스와 시청·학군 공지 모음. 매일 새벽 자동으로 갱신됩니다.">
+<meta property="og:url" content="https://atlanta.metacog.co.kr/news/">
+<meta property="og:image" content="https://atlanta.metacog.co.kr/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="애틀랜타 정착·생활 가이드">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg?v=7cae0141" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32x32.png?v=7cae0141">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16x16.png?v=7cae0141">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png?v=7cae0141">
+<link rel="manifest" href="/assets/img/site.webmanifest">
+<meta name="theme-color" content="#b8461f">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0F0ZDYP19E"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-0F0ZDYP19E', { 'allow_google_signals': false });
+</script>
+<script>
+// 첫 페인트 전에 테마를 확정해 깜빡임을 없앤다.
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img class="brand-mark" src="/assets/img/logo.svg" alt="ATL" width="34" height="34">
+      <span class="brand-text">애틀랜타 정착·생활 가이드</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="/essentials/">필수</a>
+      <a href="/housing/">주거</a>
+      <a href="/education/">교육</a>
+      <a href="/health-tax/">의료·세금</a>
+      <a href="/life/">생활</a>
+      <a href="/daily/">여가</a>
+      <a href="/business/">사업</a>
+      <a href="/wisdom/">지혜</a>
+      <a href="/checklist/">체크리스트</a>
+      <a href="/deadlines/">기한</a>
+      <a href="/events/">이벤트</a>
+    </nav>
+    <div class="header-tools">
+      <a class="icon-btn" href="/search/" aria-label="검색">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="밝은/어두운 화면 전환">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="i-sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="i-moon"><path d="M20 13.5A8 8 0 0 1 10.5 4a8.5 8.5 0 1 0 9.5 9.5z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="메뉴" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" hidden aria-label="모바일 메뉴">
+    <a href="/essentials/"><span>🛬</span>도착 직후 필수</a>
+    <a href="/housing/"><span>🏡</span>주거와 동네</a>
+    <a href="/education/"><span>🎒</span>교육과 가족</a>
+    <a href="/health-tax/"><span>🏥</span>의료·보험·세금</a>
+    <a href="/life/"><span>🌮</span>생활과 커뮤니티</a>
+    <a href="/daily/"><span>🎟️</span>일상과 여가</a>
+    <a href="/business/"><span>🏪</span>사업과 창업</a>
+    <a href="/wisdom/"><span>🧭</span>먼저 겪은 사람의 지혜</a>
+    <a href="/checklist/"><span>✅</span>90일 체크리스트</a>
+    <a href="/deadlines/"><span>⏳</span>놓치면 안 되는 기한</a>
+    <a href="/prices/"><span>🧾</span>장바구니 가격 비교</a>
+        <a href="/hmart/"><span>🛒</span>H Mart 주간 세일</a>
+    <a href="/events/"><span>📅</span>이벤트</a>
+    <a href="/news/"><span>📰</span>소식</a>
+    <a href="/search/"><span>🔍</span>검색</a>
+  </nav>
+</header>
+
+<main id="main">
+<div class="wrap page-head">
+  <nav class="crumbs" aria-label="위치"><a href="/">홈</a> <span>/</span> 소식</nav>
+  <h1>애틀랜타 소식</h1>
+  <p class="lede">지역 언론과 시청·학군 공지를 매일 새벽 모읍니다. 제목을 누르면 원문으로 갑니다.</p>
+<p class="muted small">마지막 수집 2027-01-01 12:32 EST</p>  <p class="archive-months"><strong>지난 소식</strong>
+<a href="/news/2027/01/">2027년 1월</a><a href="/news/2026/12/">2026년 12월</a><a href="/news/2026/11/">2026년 11월</a><a href="/news/2026/10/">2026년 10월</a><a href="/news/2026/09/">2026년 9월</a><a href="/news/2026/08/">2026년 8월</a>  </p>
+</div>
+<div class="wrap section">
+  <ul class="news-list">
+    <li>
+<a href="https://www.fox5atlanta.com/news/fireworks-haze-fades-metro-atlanta-new-years-day-stays-dry" rel="noopener nofollow">새해 첫날 비 없는 메트로 애틀랜타, 불꽃놀이 연무 점차 해소</a><p class="muted">불꽃놀이 미세입자로 새해 첫날 아침 일부 지역의 대기질이 건강에 해로운 수준까지 올랐으며, 이후 나아질 것으로 예보됐다는 소식입니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/149906" rel="noopener nofollow">새해 달라지는 시민권 신청… 사망한 가족 정보도 빠짐없이 신고해야</a><p class="muted">2027년 1월 19일부터 귀화 신청서(Form N-400)의 신원 검증 항목이 크게 늘어남에 따라, 팬아시안커뮤니티센터(CPACS)가 한인들이 자주 묻는 질문을 Q&amp;A로 정리한 기사입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%eb%b2%84%eb%9d%bc%ec%9d%b4%ec%a6%8c-%ec%83%88%ed%95%b4-%ed%9c%b4%eb%8c%80%ed%8f%b0-%ec%9a%94%ea%b8%88-%ec%9d%b8%ec%83%814%ec%9d%b8-%ea%b0%80%ec%a1%b1-%ec%97%b0-240%eb%8b%ac%eb%9f%ac/" rel="noopener nofollow">버라이즌(Verizon), 새해 휴대폰 요금 인상…4인 가족 연 240달러 더 낸다</a><p class="muted">버라이즌이 1월 7일부터 기존 요금제 11종의 요금을 회선당 월 1~5달러 올린다는 소식입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_22310/view.do?seq=311" rel="noopener nofollow">크리스마스 연휴 기간 동남부 지역 기상 악화 대비 안전 유의</a><p class="muted">크리스마스 연휴 전후 조지아를 포함한 미국 동남부에 강한 비와 뇌우, 강풍 등이 예상되니 안전에 유의하라는 주애틀랜타 총영사관의 안내입니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>12월 22일</span></p>
+    </li>
+    <li>
+<a href="https://johnscreekga.gov/news/2026/12/recycle-christmas-trees-on-saturday-jan-9/" rel="noopener nofollow">1월 9일(토) 크리스마스트리 재활용 행사</a><p class="muted">1월 9일(토) 오전 9시부터 오후 4시까지 The Home Depot(5950 State Bridge Road)에서 연례 행사 &#39;Bring One for the Chipper&#39;를 통해 크리스마스트리를 재활용할 수 있습니다.</p>      <p class="news-meta"><span class="src">존스크릭 시 소식</span>
+<span>12월 21일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_4878/view.do?seq=1346733" rel="noopener nofollow">미국 유학생 및 교환방문자 비자 관련 DHS 개정안 효력 정지 안내</a><p class="muted">매사추세츠 연방지방법원이 2026년 11월 16일 유학생(F-1), 교환방문자(J-1), 외국 언론인(I) 비자의 체류기간을 제한하는 국토안보부(DHS) 규정을 위법으로 판단해 전면 무효화했다는 안내입니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>11월 22일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/local/coweta-county-georgia-news-pedestrian-hit-killed-train/85-580e258e-2498-417c-993e-fb2519a4cd3b" rel="noopener nofollow">Coweta County에서 보행자 열차에 치여 사망</a><p class="muted">철도회사 CSX는 금요일 Grantville의 Roger Arnold Road 인근 선로에서 한 사람이 치명상을 입었다고 밝혔습니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/crime/standoff-underway-henry-county-subdivision-domestic-incident/85-4037dc45-e3d2-437d-bcf3-939adc1207c4" rel="noopener nofollow">Henry County 주택단지 대치 상황 후 남성 구금</a><p class="muted">경찰에 따르면 Jonesboro Road 인근 Gates of Pates Creek 주택단지에서 대치하던 남성이 추가 충돌 없이 투항했습니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.fox5atlanta.com/news/fifa-historic-firsts-big-projects-shaped-georgia-2026" rel="noopener nofollow">FIFA, 역사적인 첫 기록, 대형 프로젝트로 본 2026년 조지아</a><p class="muted">2026년 메트로 애틀랜타와 조지아의 주요 행사와 이정표 등 한 해의 큰 뉴스를 돌아보는 기사입니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.fox5atlanta.com/news/essence-village-guide-helps-fans-plan-atlanta-festival-trip" rel="noopener nofollow">애틀랜타 축제 방문 계획을 돕는 ESSENCE Village 가이드</a><p class="muted">7월 1~4일 애틀랜타에서 열릴 예정인 ESSENCE Festival of Culture의 방문 계획을 돕는 가이드 소식입니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/local/spalding-county-georgia-news-woman-hit-and-killed/85-111d90c8-b7d0-447c-8070-ee528eeaddd5" rel="noopener nofollow">Spalding County에서 새해 전날 49세 여성 치여 사망</a><p class="muted">Georgia State Patrol에 따르면 새해 전날 오후 6시 30분경 GA-16과 Vaughn Road 지점에서 49세 여성이 치여 숨졌습니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_4878/view.do?seq=1346739" rel="noopener nofollow">2027년 이준호 총영사 신년사</a><p class="muted">이준호 총영사의 2027년 새해 신년사입니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.fox5atlanta.com/news/two-people-shot-new-years-eve-northwest-atlanta" rel="noopener nofollow">새해 전날 애틀랜타 북서부에서 2명 총격 피해</a><p class="muted">경찰에 따르면 새해 전날 애틀랜타 북서부에서 17세 남성 청소년과 22세 여성이 총에 맞았습니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/local/man-suffering-gun-shot-wound-arrives-grady-hospital-private-car-atlanta/85-6f0c1930-4905-41be-afbe-30eee10a48dd" rel="noopener nofollow">총상 환자가 개인 차량으로 Grady Hospital 도착, 애틀랜타 경찰(APD) 수사</a><p class="muted">총상을 입은 사람이 개인 차량으로 병원에 도착해 경찰이 총격 발생 장소 등을 확인하고 있다는 소식입니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.fox5atlanta.com/news/thousands-gather-underground-atlanta-peach-drop-drone-show" rel="noopener nofollow">새해 전야 Atlanta Peach Drop, 전통 복숭아 낙하 대신 드론 400대 쇼</a><p class="muted">Underground Atlanta에서 열린 새해맞이 행사 Atlanta Peach Drop에서 자정의 전통 복숭아 낙하를 드론 400대 쇼로 대체한다는 소식입니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/crime/jail-records-technician-fired-arrested-allegedly-stealing-inmates-property-walton-county-georgia/85-e0a83da5-a6c9-4bb5-8d85-12f336af4aee" rel="noopener nofollow">구치소 기록 담당 직원, 수감자 소지품 절도 혐의로 해고·체포</a><p class="muted">최근 석방된 수감자의 소지품이 사라진 것을 수사관들이 확인한 뒤, 조지아 수사국(GBI)이 12월 31일 구치소 기록 담당 직원 Cynthia Nicole Malik을 체포했다는 소식입니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%ec%8b%a0%eb%85%84%ed%8a%b9%ec%a7%91-2027%eb%85%84-%ed%86%b5%ed%95%a9-%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5-%ed%95%9c%ea%b5%ad%ed%96%89-%ed%95%ad%ea%b3%b5%eb%a3%8c-%ec%8b%b8%ec%a7%88%ea%b9%8c/" rel="noopener nofollow">[신년특집] 2027년 통합 대한항공, 한국행 항공료 싸질까?</a><p class="muted">통합 대한항공의 미주 7개 노선 최저운임이 평균 29.3% 내리지만 일부 등급은 최대 13.9% 오르며, 애틀랜타발 왕복은 1,446달러부터라는 내용입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/150013" rel="noopener nofollow">[한인타운 100자 게시판] 전등사 신년법회, 블랙박스 파격세일 외</a><p class="muted">1월 9일 한인회관에서 열리는 동남부 한인단체 합동 신년하례식과 릴번 전등사 신년법회 등 한인사회 소식을 모은 게시판입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/150010" rel="noopener nofollow">비싼 가격, 강제 팁에 카드 수수료까지… “요즘 식당 가기가 겁나요”</a><p class="muted">비싼 음식값과 강제 팁, 카드 결제 수수료 등으로 늘어난 식당 이용 부담을 다룬 기사입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/150008" rel="noopener nofollow">“애틀랜타 집값 연말까지 2.7% 하락 예상”</a><p class="muted">매물 상황 변화로 2027년에는 조지아 주택 구매자들의 부담이 다소 줄고 협상 여지가 생길 수 있다는 전망을 전하는 기사입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://www.11alive.com/article/news/local/walton-county-deputy-accused-of-hit-and-run/85-6316b38d-023f-46b0-8047-899532bd103d" rel="noopener nofollow">월튼 카운티(Walton County) 보안관보, 로건빌(Loganville) 뺑소니 혐의로 해고</a><p class="muted">월튼 카운티 보안관보가 로건빌에서 뺑소니 사고를 낸 혐의를 받고 해고됐다는 소식입니다.</p>      <p class="news-meta"><span class="src">11Alive (WXIA) 지역 뉴스</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://knewsatlanta.com/%ec%95%a0%ed%8b%80%eb%9e%9c%ed%83%80-%ec%83%88%ed%95%b4%eb%a7%9e%ec%9d%b4-%ed%94%bc%ec%b9%98-%eb%93%9c%eb%a1%ad-%ec%98%a4%eb%8a%98-%eb%b0%a4-%eb%b6%80%ed%99%9c%eb%93%9c%eb%a1%a0%ec%87%bc/" rel="noopener nofollow">애틀랜타 새해맞이 ‘피치 드롭(Peach Drop)’ 부활…드론쇼로 2027년 맞는다</a><p class="muted">애틀랜타의 대표 새해맞이 행사인 피치 드롭이 12월 31일 밤 다운타운 언더그라운드 애틀랜타(Underground Atlanta)에서 드론쇼와 함께 다시 열린다는 소식입니다.</p>      <p class="news-meta"><span class="src">케이뉴스 애틀랜타</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://knewsatlanta.com/%ec%a1%b0%ec%a7%80%ec%95%84%ec%a3%bc-%ec%b5%9c%ec%b4%88-%ea%b5%ad%eb%a6%bd%ea%b3%b5%ec%9b%90-%ed%83%84%ec%83%9d%ec%98%a4%ed%81%ac%eb%a9%80%ea%b8%b0-%ec%9c%a0%ec%a0%81%ec%a7%80-%ea%b5%ad/" rel="noopener nofollow">조지아주 최초 국립공원 탄생…오크멀기 마운즈(Ocmulgee Mounds) 국립공원 승격</a><p class="muted">메이컨의 북미 원주민 유적지 오크멀기 마운즈를 국립공원으로 지정하는 법안에 트럼프 대통령이 서명해 조지아주 첫 국립공원이 생겼습니다.</p>      <p class="news-meta"><span class="src">케이뉴스 애틀랜타</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2026/12/31/georgia-has-its-first-national-park-at-the-ocmulgee-mounds-in-macon/" rel="noopener nofollow">조지아 첫 국립공원, 메이컨(Macon)의 Ocmulgee Mounds에 탄생</a><p class="muted">트럼프 대통령이 법안(H.R. 9416)에 서명하면서 Ocmulgee Mounds National Park가 조지아의 첫 국립공원(National Park)이 되었다는 소식입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/news-culture-articles/the-rise-of-atlamsterdam-atlantas-bike-boom-is-just-getting-started/" rel="noopener nofollow">&#39;Atlamsterdam&#39;의 부상: 애틀랜타 자전거 붐은 이제 시작</a><p class="muted">Beltline 17마일 구간, 새 자전거 도로, 전기자전거 리베이트 등 애틀랜타의 자전거 붐을 다룬 기사입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_4878/view.do?seq=1346740" rel="noopener nofollow">[채용] 주애틀랜타 총영사관 일반직 행정직원 채용 공고 (~1/10)</a><p class="muted">주애틀랜타 총영사관이 한국인 일반직 행정직원 1명을 채용하며, 원서는 1월 10일 24시(애틀랜타 현지시각)까지 이메일로 접수합니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>12월 30일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/dining-news/jct-kitchens-legendary-fried-chicken-is-back-for-four-nights-only/" rel="noopener nofollow">JCT Kitchen의 유명 프라이드치킨, 나흘 밤 한정으로 돌아온다</a><p class="muted">1월 11일부터 14일까지 Inman Park의 BeetleCat에서 JCT Kitchen의 프라이드치킨을 비스킷, 잼과 함께 버킷에 담아 파는 팝업 행사입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1787" rel="noopener nofollow">2027 사진전시회</a><p class="muted">2027 사진전시회를 알리는 게시글입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/dining-news/atlanta-dining-2026-year-in-review-the-openings-closings-and-whats-next/" rel="noopener nofollow">2026년 애틀랜타 외식업 결산: 개업과 폐업, 그리고 앞으로의 전망</a><p class="muted">2026년 애틀랜타의 새 식당과 문 닫은 식당, 외식 트렌드, 2027년에 주목할 식당을 정리한 기사입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://atlanta.eater.com/maps/best-chinese-restaurants-atlanta" rel="noopener nofollow">애틀랜타 일대에서 가볼 만한 중식당 15곳</a><p class="muted">Eater Atlanta가 다양한 지역 요리와 특색 있는 메뉴를 갖춘 애틀랜타 일대 중식당 15곳을 소개하는 기사입니다.</p>      <p class="news-meta"><span class="src">Eater Atlanta</span>
+<span>12월 21일</span></p>
+    </li>
+    <li>
+<a href="https://atlanta.eater.com/maps/best-new-restaurants-atlanta-heatmap" rel="noopener nofollow">애틀랜타 일대 최고의 신규 식당, 2026년 12월</a><p class="muted">Eater Atlanta가 2026년 12월 기준으로 애틀랜타 일대의 주목할 만한 새 식당을 소개하는 기사입니다.</p>      <p class="news-meta"><span class="src">Eater Atlanta</span>
+<span>12월 21일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%eb%af%b8%ea%b5%ad-%ec%9d%b8%ea%b5%ac-3%ec%96%b54247%eb%a7%8c%eb%aa%851%eb%85%84%ec%83%88-0-1-%ec%a6%9d%ea%b0%80-%ea%b7%b8%ec%b3%90/" rel="noopener nofollow">미국 인구 3억4247만명…1년 새 0.1% 증가에 그쳐</a><p class="muted">2027년 1월 1일 자정 기준 미국 인구 통계로, 증가율이 세계 평균을 크게 밑돌았다는 소식입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%eb%8d%98%ed%82%a8-2027%eb%85%84-%ec%83%88%ed%95%b4-%ec%b2%ab-%ec%bb%a4%ed%94%bc-100%eb%a7%8c%ec%9e%94-%eb%ac%b4%eb%a3%8c%eb%a1%9c-%ec%8f%9c%eb%8b%a4/" rel="noopener nofollow">던킨(Dunkin’), 2027년 새해 커피 100만잔 무료 제공</a><p class="muted">1월 3일까지 던킨 모바일 앱에 프로모션 코드를 입력하면 선착순으로 무료 커피를 제공하는 행사입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/149986" rel="noopener nofollow">[2027년 신년인사] “한인 여러분 새해 복 많이 받으세요”</a><p class="muted">존 오소프(Jon Ossoff) 조지아주 연방 상원의원이 조지아 한인들에게 전한 새해 인사입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.fox5atlanta.com/news/celebrities-arrested-throughout-metro-atlanta-2026" rel="noopener nofollow">2026년 체포되거나 소송당한 메트로 애틀랜타 연고 유명인들</a><p class="muted">힙합, 지역 라디오, 리얼리티 TV 분야 유명인들의 체포와 기소 등 2026년에 화제가 된 사건들을 돌아보는 기사입니다.</p>      <p class="news-meta"><span class="src">FOX 5 Atlanta 지역 뉴스</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2027/01/01/georgias-next-general-assembly-will-be-more-diverse/" rel="noopener nofollow">조지아 차기 주의회(General Assembly), 구성 더 다양해진다</a><p class="muted">이달 주의회 의사당(Gold Dome)에 복귀하는 조지아 의원들의 구성이 이전보다 조금 더 다양해진다는 소식입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://knewsatlanta.com/2026%eb%85%84%ec%9d%84-%eb%b3%b4%eb%82%b4%eb%a9%b0-%eb%8b%a4%ec%8b%9c-%ed%9d%ac%eb%a7%9d%ec%9d%98-%ec%a7%80%ed%9c%98%eb%b4%89%ec%9d%84-%ea%bf%88%ea%be%b8%eb%8b%a4/" rel="noopener nofollow">2026년을 보내며, 다시 희망의 지휘봉을 꿈꾸다</a><p class="muted">심장 수술과 긴 병원 생활을 겪은 필자가 2026년을 돌아보며 응원해 준 이들에게 감사를 전하는 글입니다.</p>      <p class="news-meta"><span class="src">케이뉴스 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/149982" rel="noopener nofollow">“2027년 새해… 평화와 화합의 한해를 맞읍시다”</a><p class="muted">2027년 새해를 맞아 중앙일보가 한인 사회에 응원과 평화·화합의 메시지를 전하는 글입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%ec%82%ac%ea%b3%a0-%ec%95%a0%ed%8b%80%eb%9e%9c%ed%83%80-k-%eb%af%b8%ea%b5%ad-%ec%83%9d%ed%99%9c%ec%9d%98-%eb%aa%a8%eb%93%a0-%ea%b2%83-%ea%b0%80%ec%9d%b4%eb%93%9c-%ec%84%9c/" rel="noopener nofollow">[사고] 애틀랜타 K, ‘미국 생활의 모든 것’ 가이드 서비스 출범</a><p class="muted">애틀랜타 K가 2027년 새해를 맞아 미국 생활·맛집·여행·건강 정보와 한인업소 무료 등록을 제공하는 한인 맞춤형 생활정보 플랫폼을 선보인다는 자사 알림입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://atlantak.com/%ec%8b%a0%eb%85%84%ed%8a%b9%ec%a7%91-2027%eb%85%84%ec%9d%80-%ec%99%9c-%eb%b6%89%ec%9d%80-%ec%96%91%ec%9d%98-%ed%95%b4%ec%9d%bc%ea%b9%8c/" rel="noopener nofollow">[신년특집] 2027년은 왜 ‘붉은 양의 해’일까?</a><p class="muted">60년 만에 돌아온 정미년(丁未年) ‘붉은 양의 해’의 의미를 소개하는 신년 기사로, 올해 설날은 2월 7일입니다.</p>      <p class="news-meta"><span class="src">코리아타임즈 애틀랜타</span>
+<span>1월 1일</span></p>
+    </li>
+    <li>
+<a href="https://knewsatlanta.com/%eb%9f%ac%ec%8b%9c%ec%95%84%c2%b7%ec%9a%b0%ed%81%ac%eb%9d%bc%ec%9d%b4%eb%82%98-%ec%83%88%ed%95%b4-%eb%a7%9e%ec%95%84-%ec%9d%b4%ed%8b%80%ea%b0%84-%ed%9c%b4%ec%a0%84%ed%8f%ac%eb%a1%9c-%ea%b5%90/" rel="noopener nofollow">러시아·우크라이나 새해 맞아 이틀간 휴전…포로 교환도 추진</a><p class="muted">러시아와 우크라이나가 2027년 새해를 맞아 이틀간의 한시적 휴전에 들어갔으며, 추가 전쟁포로 교환도 추진할 예정이라는 소식입니다.</p>      <p class="news-meta"><span class="src">케이뉴스 애틀랜타</span>
+<span>12월 31일</span></p>
+    </li>
+    <li>
+<a href="https://knewsatlanta.com/people%e3%80%8e%ed%9d%94%eb%93%a4%eb%a0%a4%eb%8f%84-%ea%b4%9c%ec%b0%ae%ec%95%84%e3%80%8f-%ec%a0%80%ec%9e%90-%ec%a7%80%ec%84%b8%ec%98%81/" rel="noopener nofollow">[People] 『흔들려도 괜찮아』 저자 지세영</a><p class="muted">첫 에세이 『흔들려도 괜찮아』의 텀블벅 펀딩을 2027년 1월 25일까지 진행 중인 지세영 저자를 소개하는 기사입니다.</p>      <p class="news-meta"><span class="src">케이뉴스 애틀랜타</span>
+<span>12월 30일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2026/12/30/the-blue-tsunami-an-fbi-seizure-of-2020-ballots-and-the-other-georgia-stories-that-shaped-2026/" rel="noopener nofollow">블루 쓰나미, FBI의 2020년 투표용지 압수 등 2026년을 만든 조지아 뉴스</a><p class="muted">중간선거와 FBI의 압수수색 등 2026년 조지아의 주요 뉴스를 돌아보는 연말 결산 기사입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>12월 30일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/great-reads/chaka-khan-serenbe-plantbaed-cafe/" rel="noopener nofollow">펑크(funk)의 새로워진 영혼: Serenbe에서 행복한 터전을 찾은 Chaka Khan</a><p class="muted">그래미상 11회 수상자 Chaka Khan이 Serenbe에서 식물성 카페 Plantbaed Cafe를 열고 새 앨범 발매, 투어 발표, 자선 활동을 이어가는 근황을 다룬 기사입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 30일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/health/eight-unique-relaxation-treatments-for-a-zen-start-to-the-new-year/" rel="noopener nofollow">새해를 편안하게 시작하는 이색 휴식 프로그램 8가지</a><p class="muted">로봇 마사지, 금박 족욕, 야간 호텔 스파 단독 이용 등 메트로 애틀랜타와 인근의 휴식 장소를 소개하는 기사입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 29일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1789" rel="noopener nofollow">고급 레스토랑 매매</a><p class="muted">셋업 비용 80만 달러가 들었다는 고급 레스토랑을 25만 달러에 매매한다는 광고입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 29일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1788" rel="noopener nofollow">한국식당 매매</a><p class="muted">월매상 3만 1천 달러라고 소개한 분식 위주의 한국식당을 7만 달러에 매매한다는 광고입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 29일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2026/12/29/georgia-congressman-says-pushing-for-cleanup-of-pfas-pollution-is-personal/" rel="noopener nofollow">조지아 연방 하원의원 &#34;PFAS 오염 정화 추진은 내게도 개인적인 문제&#34;</a><p class="muted">Northwest Georgia를 지역구로 둔 Clay Fuller 연방 하원의원(공화당)이 지역의 PFAS 오염 정화를 과제로 삼고 나섰다는 소식입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>12월 29일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2026/12/28/repub/trump-threatens-more-us-strikes-against-cuba-as-dems-slam-overnight-attack/" rel="noopener nofollow">트럼프, 쿠바 추가 공습 경고… 민주당은 야간 공격 강력 비판</a><p class="muted">트럼프 대통령과 내각 관리들이 쿠바에 대한 야간 공격을 성공적이었다고 평가하며 추가 공습 가능성을 경고했고, 민주당은 이 공격을 강하게 비판했다는 소식입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://georgiarecorder.com/2026/12/28/georgia-supreme-court-to-hear-dillie-disqualification-appeal/" rel="noopener nofollow">조지아 대법원, Dillie 후보 자격 박탈 항소 심리 예정</a><p class="muted">선거에서 이긴 민주당 후보가 소송으로 자격을 박탈당한 것과 관련해, 조지아 대법원이 현직 공화당 주의원의 취임을 일시 중단시켰다는 소식입니다.</p>      <p class="news-meta"><span class="src">Georgia Recorder</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantamagazine.com/news-culture-articles/a-love-letter-to-trader-vics/" rel="noopener nofollow">Trader Vic&#39;s에 보내는 러브레터</a><p class="muted">Hilton Atlanta 다운타운에 있는 티키 바 Trader Vic&#39;s가 올해 50주년을 맞은 가운데, 매년 이곳에서 생일을 보내는 Garrett Martin이 애정을 담아 쓴 글입니다.</p>      <p class="news-meta"><span class="src">Atlanta Magazine</span>
+<span>12월 28일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1786" rel="noopener nofollow">알래스카 크루즈 / 바하마 크루즈</a><p class="muted">알래스카 크루즈와 바하마 크루즈에 관한 게시글입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 24일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1785" rel="noopener nofollow">스테이트팜(State Farm) Sales Agent / Service Agent 모집</a><p class="muted">스테이트팜의 Sales Agent와 Service Agent를 모집하는 구인 게시글입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 23일</span></p>
+    </li>
+    <li>
+<a href="https://www.atlantajoongang.com/?kboard_content_redirect=1784" rel="noopener nofollow">어메이징 리얼 남미여행</a><p class="muted">&#39;어메이징 리얼 남미여행&#39;이라는 제목의 남미 여행 관련 알림입니다.</p>      <p class="news-meta"><span class="src">애틀랜타 중앙일보 알림판</span>
+<span>12월 22일</span></p>
+    </li>
+    <li>
+<a href="https://johnscreekga.gov/news/2026/12/boardwalk-pedestrian-tunnel-receive-award/" rel="noopener nofollow">Boardwalk와 보행자 터널, 수상</a><p class="muted">Boardwalk at Town Center와 Medlock Bridge 보행자 터널이 Institute of Transportation Engineers Georgia Section(ITE GA)의 Innovation in Transportation Award를 받았다는 소식입니다.</p>      <p class="news-meta"><span class="src">존스크릭 시 소식</span>
+<span>12월 21일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_4878/view.do?seq=1346735" rel="noopener nofollow">[채용] 주애틀랜타 총영사관 일반직 행정직원 채용공고 (~12/17)</a><p class="muted">주애틀랜타 총영사관이 한국인 일반직 행정직원 2명을 채용하는 공고로, 원서 접수 기한은 12월 17일(목) 24:00(애틀랜타 현지시각)까지입니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>12월 7일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_4878/view.do?seq=1346734" rel="noopener nofollow">[채용] 주애틀랜타 총영사관 정부 행사(마이애미) 단기 지원인력 모집 재공고 (~11/30)</a><p class="muted">주애틀랜타 총영사관이 마이애미에서 열리는 정부 공식 외교행사를 도울 단기 지원인력을 모집하는 재공고입니다(기한 11월 30일).</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>11월 24일</span></p>
+    </li>
+    <li>
+<a href="https://overseas.mofa.go.kr/us-atlanta-ko/brd/m_22310/view.do?seq=310" rel="noopener nofollow">미국 추수감사절(Thanksgiving Day) 연휴 안전 유의</a><p class="muted">주애틀랜타 총영사관이 추수감사절 연휴의 이동량 증가와 교통 단속 강화에 대비해 안전에 유의하라고 당부한 공지입니다.</p>      <p class="news-meta"><span class="src">주애틀랜타 총영사관</span>
+<span>11월 24일</span></p>
+    </li>
+  </ul>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">애틀랜타 정착·생활 가이드</p>
+        <p class="muted">애틀랜타 둘루스·스와니 일대에 자리 잡고, 잘 사는 데 필요한 정보와 지혜</p>
+      </div>
+      <div>
+        <p class="footer-head">분야</p>
+        <ul>
+<li><a href="/essentials/">도착 직후 필수</a></li><li><a href="/housing/">주거와 동네</a></li><li><a href="/education/">교육과 가족</a></li><li><a href="/health-tax/">의료·보험·세금</a></li><li><a href="/life/">생활과 커뮤니티</a></li><li><a href="/daily/">일상과 여가</a></li><li><a href="/business/">사업과 창업</a></li><li><a href="/wisdom/">먼저 겪은 사람의 지혜</a></li>        </ul>
+      </div>
+      <div>
+        <p class="footer-head">도구</p>
+        <ul>
+          <li><a href="/checklist/">90일 체크리스트</a></li>
+          <li><a href="/deadlines/">놓치면 안 되는 기한</a></li>
+          <li><a href="/prices/">장바구니 가격 비교</a></li>
+          <li><a href="/hmart/">H Mart 주간 세일</a></li>
+          <li><a href="/events/">이벤트 캘린더</a></li>
+          <li><a href="/news/">지역 소식</a></li>
+          <li><a href="/search/">검색</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">
+      이 사이트는 정착 과정을 안내하는 참고 자료입니다. <strong>이민·세무·법률 자문이 아닙니다.</strong>
+      수수료·기한·자격 요건은 자주 바뀌므로 실제 진행 전 반드시 각 문서에 링크된 공식 페이지에서 다시 확인하세요.
+    </p>
+    <p class="muted small footer-meta"><span>마지막 빌드 2027-01-01 12:35 EST (애틀랜타 현지 시간)</span><a href="/privacy/">개인정보 처리방침</a></p>
+  </div>
+</footer>
+
+<script src="/assets/js/site.js" defer></script>
+<script>
+// 오프라인·빠른 재방문용 서비스 워커. HTML 은 항상 서버 우선이라 낡은 페이지가 뜨지 않는다 (sw.js 참고).
+if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); }); }
+</script>
+</body>
+</html>
